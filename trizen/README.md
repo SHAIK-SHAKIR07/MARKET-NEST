@@ -327,8 +327,8 @@ Possible future enhancements include:
 
 # Author
 
-Ramesh Konkipudi
+Shaik Shakir
 Full Stack Developer (MERN)
 
 GitHub Repository
-[https://github.com/Konkipudi-Ramesh/trizen](https://github.com/Konkipudi-Ramesh/trizen)
+[https://github.com/SHAIK-SHAKIR07/MARKET-NEST.git](https://github.com/SHAIK-SHAKIR07/MARKET-NEST.git)
